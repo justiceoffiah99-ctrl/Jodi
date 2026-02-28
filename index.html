@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jodi — Personal Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="avatar">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="50" cy="38" r="22" fill="#c9d4e8"/>
+          <ellipse cx="50" cy="95" rx="34" ry="24" fill="#c9d4e8"/>
+        </svg>
+      </div>
+      <h1>Jodi</h1>
+      <p class="bio">
+        Designer &amp; developer building thoughtful digital experiences.
+        I care about simplicity, accessibility, and the details that make
+        software feel human.
+      </p>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+      <ul class="project-list">
+        <li class="project-card">
+          <div class="project-info">
+            <h3><a href="#" class="project-link">Palette</a></h3>
+            <p>A minimal colour tool for designers. Pick, adjust, and export accessible colour systems.</p>
+          </div>
+          <span class="tag">Design Tool</span>
+        </li>
+        <li class="project-card">
+          <div class="project-info">
+            <h3><a href="#" class="project-link">Logbook</a></h3>
+            <p>Plain-text journalling app with end-to-end encryption and a distraction-free editor.</p>
+          </div>
+          <span class="tag">Open Source</span>
+        </li>
+        <li class="project-card">
+          <div class="project-info">
+            <h3><a href="#" class="project-link">Waypoint</a></h3>
+            <p>CLI tool that generates clean changelogs from conventional commits.</p>
+          </div>
+          <span class="tag">CLI</span>
+        </li>
+        <li class="project-card">
+          <div class="project-info">
+            <h3><a href="#" class="project-link">Folio</a></h3>
+            <p>Static site template for creative portfolios — zero dependencies, pure HTML &amp; CSS.</p>
+          </div>
+          <span class="tag">Template</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <h2>Get in touch</h2>
+      <p class="contact-intro">Have a project in mind or just want to say hello? Send me a message.</p>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required />
+          <span class="error-msg" id="nameError"></span>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required />
+          <span class="error-msg" id="emailError"></span>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <span class="error-msg" id="messageError"></span>
+        </div>
+        <button type="submit" class="btn">Send message</button>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      <a href="https://github.com/" aria-label="GitHub">GitHub</a>
+      <a href="https://twitter.com/" aria-label="Twitter">Twitter</a>
+      <a href="mailto:hello@example.com">hello@example.com</a>
+    </p>
+    <p class="copyright">&copy; 2026 Jodi</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
